@@ -1,0 +1,1 @@
+The html code and assets are provided, you just need to code CSS and ( JS if required )
